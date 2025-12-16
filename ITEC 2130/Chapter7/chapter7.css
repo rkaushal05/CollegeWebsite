@@ -1,0 +1,8 @@
+<?php
+echo "Display information received from Form";
+echo "Firstname ".$GET['fname']."<br>";
+echo "Lastname ".$GET['lname']."<br>";
+
+echo "Rating given: ".$GET['rate']."<br>";
+
+?> 

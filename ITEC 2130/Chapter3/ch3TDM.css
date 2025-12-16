@@ -1,0 +1,109 @@
+/* Base styles you provided */
+body {
+    background-color: #E6E6FA;
+    color: #191970;
+    font-family: Arial, Verdana, sans-serif;
+}
+
+h1 {
+    background-color: #191970;
+    color: #E6E6FA;
+    line-height: 200%;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h2 {
+    background-color: #AEAED4;
+    color: #191970;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+p {
+    font-size: 0.90em;
+    text-indent: 3em;
+    background-color: #fff;  /* added to match earlier design */
+    overflow: auto;
+}
+
+ul {
+    font-weight: bold;
+}
+
+/* Layout container */
+#container {
+    width: 80%;
+    margin: auto;
+    background-color: #f3ebad;  /* optional page background container */
+}
+
+/* Navigation bar */
+nav {
+    background-color: #6d610b;
+    width: 20%;
+    float: left;
+    padding: 10px;
+}
+
+nav ul li {
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul li a:hover {
+    color: #c2e30c;
+    padding-left: 10px;
+}
+
+/* Main content */
+main {
+    margin-left: 20%;
+    background-color: #eedf70;
+    padding: 0 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #585855;
+    text-align: center;
+    color: #fff;
+    padding: 10px;
+}
+
+/* Images */
+img {
+    float: right;
+}
+
+/* Utility */
+.clear {
+    clear: both;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Responsive design */
+@media only all and (max-width: 768px) {
+    #container {
+        width: 100%;
+    }
+
+    nav {
+        width: 100%;
+        float: none;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+    img {
+        display: none;
+    }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Project 3 - Season Theme + Dice Game</title>
+
+    <link rel="stylesheet" type="text/css" href="project3.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script type="text/javascript" src="project3.js"></script>
+
+</head>
+
+<body>
+    <h2 id="greeting" style="display:none;">Welcome to my Project 3!</h2>
+
+    <h3>Choose a Season Theme:</h3>
+
+    <div id="seasonSection">
+        <img src="Winter.jpg" class="seasonImg" id="winter" alt="Winter">
+        <img src="Spring.jpg" class="seasonImg" id="spring" alt="Spring">
+        <img src="Summer.jpg" class="seasonImg" id="summer" alt="Summer">
+        <img src="Fall.jpg" class="seasonImg" id="fall" alt="Fall">
+    </div>
+
+
+    <div id="colorBtns">
+        <button class="seasonColor" data-color="#b0d8ff">Winter Blue</button>
+        <button class="seasonColor" data-color="#b7f7b7">Spring Green</button>
+        <button class="seasonColor" data-color="#ffe68a">Summer Yellow</button>
+        <button class="seasonColor" data-color="#ffb07c">Fall Orange</button>
+    </div>
+
+    <button id="resetTheme">Reset Theme</button>
+
+    <hr>
+
+    <h1>Dice Game</h1>
+
+    <div id="wrapper">
+
+        <p>
+            Pick color
+            <input type="color" id="colorPick" value="#000000">
+        </p>
+
+        <table id="numberTable">
+            <tr>
+                <td class="numBox">1</td>
+                <td class="numBox">2</td>
+            </tr>
+            <tr>
+                <td class="numBox">3</td>
+                <td class="numBox">4</td>
+            </tr>
+            <tr>
+                <td class="numBox">5</td>
+                <td class="numBox">6</td>
+            </tr>
+        </table>
+
+        <table id="diceTable">
+            <tr>
+                <td id="d1"></td>
+                <td id="d2"></td>
+                <td id="d3"></td>
+            </tr>
+            <tr>
+                <td id="d4"></td>
+                <td id="d5"></td>
+                <td id="d6"></td>
+            </tr>
+            <tr>
+                <td id="d7"></td>
+                <td id="d8"></td>
+                <td id="d9"></td>
+            </tr>
+        </table>
+
+        <p>
+            <input type="button" id="rollBtn" value="ROLL DICE">
+            <input type="button" id="resetBtn" value="RESET">
+        </p>
+
+        <p id="copy">Copyright © 2025 Kaushal Rai</p>
+
+    </div>
+
+</body>
+</html>

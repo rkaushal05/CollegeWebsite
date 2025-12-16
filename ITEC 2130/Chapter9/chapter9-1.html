@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Chapter6</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="chapter9.css">
+
+    <!-- FIXED: added .js extension -->
+    <script src="chapter9-1.5.js"></script>
+
+    <!-- FIXED: keeping the same CDN, no changes -->
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            $("#image1").click(function() {
+                alert("JQUERY is a JavaScript Library");
+            });
+
+            $("#hide1").click(function() {
+                $("#image1").hide(1000);
+            });
+
+            $("#Show").click(function() {
+                $("#image1").show(1000);
+            });
+
+            $("h1").click(function() {
+                $("p").css("color", "#ff8000");
+                $("p").css("backgroundColor", "#ffff00");
+                $("p").slideToggle(1000);
+            });
+
+            $("li:odd").css("color", "#0000ff");
+        });
+    </script>
+</head>
+
+<body>
+
+<div id="container">
+
+<header>
+    <!-- FIXED: removed empty heading -->
+    <h1>Chapter 6</h1>
+</header>
+
+<nav></nav>
+
+<main>
+
+    <!-- FIXED: added alt attribute -->
+    <img src="1.jpeg" height="100" width="100" id="image1"
+         onclick="changeImage()"
+         onmouseover="changeHeight()"
+         onmouseleave="changeback()"
+         alt="Interactive Image">
+
+    <!-- FIXED: unique ID -->
+    <input type="color" id="c1" onchange="backgroundColor()">
+
+    <!-- FIXED: unique ID, behavior unchanged -->
+    <input type="radio" name="r1" id="r1red" onclick="changeText('#ff0000')"> red
+    <input type="radio" name="r1" id="r1yellow" onclick="changeText('#ffff00')"> yellow
+
+    <br>
+
+    <h1>Click to see Information</h1>
+
+    <!-- FIXED: section now has heading -->
+    <section>
+        <h2>Information</h2>
+
+        <!-- FIXED: p tag cannot contain <ol> -->
+        <p>Here is the information</p>
+
+        <!-- FIXED: removed “Jquery Events” text from inside <ol> -->
+        <ol>
+            <li>Click</li>
+            <li>dbClick</li>
+            <li>Mouseover</li>
+            <li>Mousedown</li>
+        </ol>
+
+        <button id="hide1">Hide</button>
+        <button id="Show">Show</button>
+
+    </section>
+
+</main>
+
+<footer></footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+    background-color: white;
+}
+
+#greeting {
+    font-size: 24px;
+    margin-top: 20px;
+    color: #333;
+}
+
+#seasonSection {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.seasonImg {
+    width: 150px;
+    height: 120px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px solid #ddd;
+}
+
+.seasonImg:hover {
+    transform: scale(1.2);
+}
+
+#colorBtns {
+    margin-top: 10px;
+}
+
+.seasonColor {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+}
+
+#resetTheme {
+    margin-top: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+#wrapper {
+    width: 400px;
+    margin: 0 auto;
+}
+
+#numberTable {
+    margin: 0 auto;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#numberTable td {
+    width: 100px;
+    height: 60px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    border: 1px solid #cccccc;
+    cursor: pointer;
+    background-color: #ffdddd;
+}
+
+#diceTable {
+    margin: 30px auto 10px auto;
+    border-collapse: collapse;
+    background-color: #c9c9c9;
+    border-radius: 20px;
+}
+
+#diceTable td {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 28px;
+}
+
+#rollBtn, #resetBtn {
+    margin: 10px 5px;
+    padding: 8px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#rollBtn { background-color: #44aa44; color: white; }
+#resetBtn { background-color: #cccccc; }
+
+#copy {
+    margin-top: 15px;
+    font-size: 14px;
+}

@@ -1,0 +1,43 @@
+body {
+    background: #e4e0dc url("images/5.jpg") repeat-x top;
+    background-image: linear-gradient(#cea277, #dce4dc, #07e9e9);
+}
+
+#container {
+    width: 80%;
+    margin: 100px auto;
+    background-color: #ddce84;
+    border: 2px solid #000;
+    border-radius: 10px;
+}
+
+header {
+    background-color: #a9f3ca;
+    background-image: url(images/3.avif);
+}
+
+h1 {
+    padding: 10px 20px 20px 40px;
+    border: 2px solid #000;
+    border-radius: 10px 40px 30px 40px;
+    color: rgba(110, 194, 124, 0.8);
+}
+
+nav {
+    background-color: #aa6868;
+    color: #fff;
+}
+
+main {
+    background-color: #c5ae9f;
+}
+
+footer {
+    background-color: #3b8a76;
+    color: #fff;
+}
+
+img {
+    border: 2px solid #000;
+    border-radius: 40px;
+}

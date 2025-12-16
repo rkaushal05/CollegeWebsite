@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <title>Chapter 7</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="chapter7.css">
+</head>
+<body>
+    <div id ="container">
+        <header>
+            <h1>Chapter 7</h1>
+        </header>
+        <nav></nav>
+        <main>
+            <form method ="get" action="display.php">
+                <fieldset><legend>Personal Information</legend>
+                <label>Firstname<input type = "text" name = "fname" id = "fname" placeholder="John" maxlength="50" tabindex="4"></label><br>
+                <label>Lastname<input type = "text" name = "lname" id = "lname" value="Doe" tabindex="3"></label><br>
+                <label>Password<input type = "password" name = "pwd" id = "pwd" tabindex="5"></label><br>
+
+                <label>Enter your comments here: 
+                    <textarea name="comments" id="comments" rows ="2" cols="50" tabindex="1"></textarea>
+                </label> <br>
+                <label>Hobbies</label><br>
+                <label>Music <input type="checkbox" name ="hobbies" id="music" value = "music" checked></label>
+                <label>Sports <input type="checkbox" name ="hobbies" id="sports" value = "sports"></label>
+                <label>Reading <input type="checkbox" name ="hobbies" id="reading" value = "reading"></label>
+                <br>
+                <label>Major</label><br>
+                <label>SoftwareEngineer<input type = "radio" name ="major" id="se" value = "SoftwareEngineer" checked></label>
+                <label>DigitalMedia<input type = "radio" name ="major" id="dm" value = "DigitalMedia"></label>
+                <label>CyberSecurity<input type = "radio" name ="major" id="cs" value = "CyberSecurity"></label>
+                <br>
+                <label>Gender</label>
+                <label>Female <input type = "radio" name= "gender" id = "f" value="f"></label>
+                <label>Male <input type = "radio" name= "gender" id = "m" value="m"></label> 
+
+                <br>
+                <label>Date of Birth<input type="date" name = "dob" id="dob"></label><br>
+                <label>Email <input type ="email" name="email" id="email"></label><br>
+                <label>Fav. Color<input type="color" name="fcolor" id="fcolor"></label><br>
+                <label>Rate between 1 to 5: <br> Low 1<input type="range" name="rate" id="rate" min="1" max="5">5 High</label><br>
+                <label>Website URL<input type="url" name="weburl" id="weburl"></label>
+
+                <label>State
+                    <select name="state" id="state">
+                        <option value="GA">GA</option>
+                        <option value="NY">NY</option>
+                        <option value="MA" selected>MA</option>
+                        <option value="FL">FL</option>
+                    </select>
+                </label>
+                <input type ="hidden" name ="hid" value ="yes">
+                <br>
+                </fieldset>
+                <input type = "submit" value = "SignUP">
+                <input type = "reset" value="Clear">
+                <input type = "button" name = "b1" id="b1" value="Grow">
+                <button name= "b2" id="b2">Shrink</button>
+                <input type="image" src="apple-icon-57x57.png" name = "b3" id ="b3" alt="Image button">
+
+            </form>
+        </main>
+        <footer>
+            <a href="7HTML.png">HTML Validator Screenshot</a> 
+
+        </footer>
+    </div>
+</body>
+
+
+
+
+
+</html>

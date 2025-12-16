@@ -1,0 +1,48 @@
+body {
+    background-color: white;
+    color: green;
+    text-decoration: underline;
+    word-spacing: 18px;
+    text-indent: 5px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    text-align: center;
+}
+
+nav {
+    font-size: 1.15em;
+    background-color: #24626d;
+    text-align: center;
+}
+
+ul li {
+    font-weight: 800;
+    line-height: 1.5em;
+    letter-spacing: 15px;
+    margin: 10px 5px;
+}
+
+#wrapper {
+    width: 80%;
+    background-color: #bbbbbb;
+    margin: 0 auto;
+}
+
+.italic {
+    font-style: italic;
+    color: #500808;
+}
+
+header h1 {
+    background-color: #9b9b79;
+    text-shadow: 2px 7px 5px #5e5c55;
+}
+
+.format {
+    font-weight: 800;
+    font-size: 1.2em;
+    text-decoration: underline;
+}

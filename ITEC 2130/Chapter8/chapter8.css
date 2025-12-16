@@ -1,0 +1,59 @@
+body{
+    background:#e4e0dc url("images/4.jpg") repeat-x top;
+    background-image: linear-gradient( to right, #ccb996, #d19a62, #d8ae5f);
+}
+#container{
+    width:80%;
+    margin:10px auto;
+    background-color:#fdd7d9;
+    border:2px solid #000;
+    border-radius:10px;
+}
+header{
+    background-color:#f3c5a9;
+    background-image: url(images/2.jpg);
+}
+h1{
+    padding:10px 20px 20px 40px;
+    border:2px solid #000;
+    border-radius: 10px 40px 30px 40px;
+    color:rgba(4, 112, 46, 0.8);
+}
+nav{
+    background-color:#e4ab87;
+    color:#fff;
+}
+main{
+    background-color:#fcab94;
+}
+footer{
+    background-color:#7e6658;
+    color:#fff;
+}
+img{
+    border:2px solid #000;
+    border-radius:40px;
+}
+.gallery{
+    display:none;
+}
+a:hover .gallery{
+    display:block;
+    position:absolute;
+    margin-left:20%;
+    transform: rotate(13deg);
+}
+.smenu{
+    display:none;
+}
+#menu:hover .smenu{
+    display:block;
+}
+ul li{
+    list-style-type:none;
+    margin-left:140px;
+    background-color:#dfa17b;
+}
+a{
+    color:#fff;
+}

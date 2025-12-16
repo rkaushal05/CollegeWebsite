@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Chapter 9</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="chapter9.css">
+        <script type = "text/javascript">
+            //alert("Welcome to our Webpage!")
+        </script>
+
+    </head>
+    <body>
+        <header>
+            <div id = "container"></div>
+            <h1>Chapter 9 : Javascript</h1>
+        </header>
+        <nav>
+            <a href="home.htm" onmouseover="alert ('Click to go home')"> Home</a>
+        </nav>
+        <main>
+    <script type ="text/javascript">
+        //alert(" Main , Welcome to our Webpage!");
+        //document.write("<h1>Hello!</h1>");
+        //var name;
+        //name-prompt("Enter the faculty name, on duty");
+        //document.write("Faculty Name: ")
+        //document.write("Faculty Name: " + name);
+
+        var num1= parseInt(prompt("Enter first Number"));
+        var num2 = parseInt(prompt("Enter second number"));
+        var operator = parseInt(prompt("Enter +-/*"));
+        document.write("Addition: " , num1+num2 , "<br>");
+        document.write("Subtraction: " , num1-num2 , "<br>");
+        document.write("Multiplication: " + num1*num2 , "<br>");
+        document.write("Division: " + num1/num2 , "<br>");
+        if(num1<num2){
+            document.write("num2 is greater")
+        } else {
+            document.write("num1 is greater)")
+        }
+        result=myWork();
+        document.write("<br>RESULT: ",result);
+
+        function calc(x,y,op)
+        {
+         if(op=="+") 
+         {
+            return(num1+num2)
+         }else if(op=="-")
+         {
+            return(num1-num2)
+         }else
+         {
+            return("operator is not correct");
+         }
+        }
+        result = calc(num1,num2,operator)
+        document.write("<br>Result: " + result)
+
+        function myWork() {
+            return(num1+num2);
+        }
+
+    </script>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
+
+
+
+
+
+</html>

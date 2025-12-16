@@ -1,0 +1,69 @@
+/* Kaushal Rai - Lab 2 CSS file */
+
+#Container {
+    background-color: white;
+    box-shadow: 3px 3px 3px #e4c575;
+    margin: 20px auto;
+    padding: 0px;
+    width: 80%;
+}
+body {
+    color: #666666;
+    background-color: #06392c;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 20px;
+}
+header {
+    background-color: #000033;
+    color: white;
+    text-align: left;
+    padding: 20px;
+    background-image: url(sunset.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+main {
+    margin: 10px;
+}
+main strong {
+    color: #06392c;
+    font-size: large;
+}
+dd {
+    margin-left: 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    color: #e4c575;
+}
+
+
+nav {
+    background-color: #e4c575;
+    text-align: left;
+    padding: 4px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: #2e2ed1;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    font-size: 1em;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #0000cc;
+    text-decoration: none;
+}
